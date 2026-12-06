@@ -1,0 +1,11 @@
+[project]
+name = "local-tts"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.165.2",
+    "kokoro>=0.9.4",
+    "numpy>=2.4.6",
+    "soundfile>=0.14.0",
+    "uvicorn[standard]>=0.55.0",
+]
