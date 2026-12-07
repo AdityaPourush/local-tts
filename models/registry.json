@@ -1,0 +1,31 @@
+
+{
+  "models": [
+    {
+      "id": "mithi-tiny",
+      "name": "Mithi Tiny",
+      "description": "Lightweight multilingual text-to-speech model",
+      "size": "9.9 MB",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/Oomni/mithi-tiny",
+      "directory": "models/mithi-tiny",
+      "adapter": {
+        "module": "app.adapters.mithi",
+        "class": "MithiAdapter"
+      },
+      "languages": [
+        "hi", "en", "bn", "gu", "kn", "ml",
+        "mr", "or", "pa", "ta", "te"
+      ],
+      "required_files": [
+        "run.py",
+        "config.json",
+        "chars.json",
+        "decoder.safetensors",
+        "voices.safetensors",
+        "word_encoder.safetensors",
+        "writer.safetensors"
+      ]
+    }
+  ]
+}

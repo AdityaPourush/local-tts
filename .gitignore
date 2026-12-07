@@ -1,3 +1,28 @@
 .venv
 generated/
 uv.lock
+
+models/mithi-tiny/
+!models/registry.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Model weights
+models/**/*.safetensors
+models/**/*.onnx
+models/**/*.pt
+models/**/*.pth
+
+# Generated audio
+generated/
+output/*
+
+# Keep output directory
+!output/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
