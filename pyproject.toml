@@ -1,12 +1,15 @@
 [project]
 name = "local-tts"
 version = "0.1.0"
+description = "Local, offline text-to-speech pipeline (Kokoro first), CPU-only."
 requires-python = ">=3.11"
 dependencies = [
-    "fastapi>=0.165.2",
-    "huggingface-hub>=2.6.0",
-    "kokoro>=0.9.4",
-    "numpy>=2.4.6",
-    "soundfile>=0.14.0",
-    "uvicorn[standard]>=0.55.0",
+    "typer>=0.29.3",
 ]
+
+[project.scripts]
+local-tts = "local_tts.cli:main"
+
+[build-system]
+requires = ["uv_build<0.14,>=0.13"]
+build-backend = "uv_build"
