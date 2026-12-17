@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Local, offline text-to-speech pipeline (Kokoro first), CPU-only."
 requires-python = ">=3.11"
 dependencies = [
+    "kokoro>=0.9.4",
     "typer>=0.29.3",
 ]
 
@@ -13,3 +14,8 @@ local-tts = "local_tts.cli:main"
 [build-system]
 requires = ["uv_build<0.14,>=0.13"]
 build-backend = "uv_build"
+
+[tool.uv]
+override-dependencies = [
+    "spacy-curated-transformers; sys_platform == 'never'",
+]
